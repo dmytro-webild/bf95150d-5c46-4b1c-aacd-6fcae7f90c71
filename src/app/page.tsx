@@ -161,7 +161,7 @@ export default function LandingPage() {
         {
           title: "World-Class Spa",
           description: "Rejuvenate with traditional treatments using local botanical oils.",
-          imageSrc: "http://img.b2bpic.net/free-photo/stylish-bohemian-couple-love-enjoing-holidays-young-attractive-slim-girl-handsome-man-love-embracing-each-other-walking-tropical-garden_273443-5287.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/stylish-bohemian-couple-love-enjoing-holidays-young-attractive-slim-girl-handsome-man-love-embracing-each-other-walking-tropical-garden_273443-5287.jpg?_wi=1",
           imageAlt: "Luxury spa treatment",
         },
         {
@@ -291,7 +291,7 @@ export default function LandingPage() {
             text: "Select",
             href: "#contact",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/stylish-bohemian-couple-love-enjoing-holidays-young-attractive-slim-girl-handsome-man-love-embracing-each-other-walking-tropical-garden_273443-5287.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/stylish-bohemian-couple-love-enjoing-holidays-young-attractive-slim-girl-handsome-man-love-embracing-each-other-walking-tropical-garden_273443-5287.jpg?_wi=2",
           imageAlt: "luxury beach hotel tropical view",
         },
       ]}
